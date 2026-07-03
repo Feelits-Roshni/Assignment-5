@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerosh Boutique</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+      body{
+        background-image: url(https://img.magnific.com/free-vector/purple-mandala-pattern-black-background_53876-86320.jpg?semt=ais_hybrid&w=740&q=80);
+       background-size: contain;
+  }
+      .navbar{
+        backdrop-filter: blur(10px);
+        background-color: rgba(98, 78, 78, 0.1) !important;
+      }
+      .navbar-header{
+            color: rgb(238, 231, 238);
+            font-size: 30px;
+            font-weight: bolder;
+            padding-left: 30px;
+            }
+            .navbar-nav{
+              color: rgb(237, 229, 237);
+              font-size: 25px;
+              padding: 5px;
+              margin: 10px;
+            
+            }
+            
+            .nav-link{
+              color:  rgb(238, 231, 238); 
+            }
+            svg{
+               color:  rgb(238, 231, 238);
+               margin: 15px;
+            }
+            .row{
+              margin: 40px;
+              color: aliceblue;
+              align-items: center;
+              padding: 20px;
+            
+             h1{
+              font-size: 70px;
+              font-weight: 60%;
+            }
+           
+          }
+          
+            .carousel-inner img{
+            height: 500px;
+            border-radius: 10px;
+            object-fit: cover;
+        } 
+        .carousel-caption{
+          color: aliceblue;
+          font-size: 60px;
+          font-style: italic;
+        }
+        
+         
+        
+footer{
+ backdrop-filter: blur(10px);
+        background-color: rgba(98, 78, 78, 0.1) !important;
+        align-items: center;
+}
+.btn {
+  background-color: #b54d75; /* Ruby / Vivid Magenta */
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(224, 17, 95, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #b7748d; /* Deep rich berry */
+  color: black;
+  box-shadow: 0 6px 18px rgba(224, 17, 95, 0.5);
+  transform: translateY(-2px);
+
+
+}
+.link{
+  text-align: center;
+}
+.navbar{
+  a:hover{
+    color:#f4aac5;
+  }
+}
+
+
+.navbar-toggler-icon{
+  filter: invert(1);
+  
+ }
+ .navbar-toggler{
+   border-color: white;
+    
+  
+ }
+
+ @media (max-width: 768px){
+  .home img{
+    height: auto;
+    width: 100%;
+    align-items: center;
+  }
+  .sarees h2{
+    font-size: 34px !important;
+    font-weight: 600 !important;
+  }
+   h1{
+                font-size: 34px !important;
+                font-weight: 600 !important;
+              }
+          .offers{
+            height: auto !important;
+            width: 100%;
+            border-radius: 10px;
+            
+          }
+          .navbar-header {
+    color: rgb(238, 231, 238);
+    font-weight: bolder;
+    padding-left: 15px; /* Reduced from 30px so it fits nicely on mobile */
+    font-size: 20px;    /* A clean, legible mobile size */
+}
+
+.navbar-nav {
+    color: rgb(237, 229, 237);
+    padding: 5px;
+    margin: auto;
+    justify-content: space-between;
+    font-size: 18px;
+
+        }
+      }
+      #homesec, #contactsec, #offersec{
+        scroll-margin-top: 15vh;
+      }
+      #featuresec{
+        scroll-margin-top: 7vh;
+      }
+      #one, #two, #three, #four{
+        scroll-margin-top: 25vh;
+      }
+
+    </style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  
+    <span class="navbar-header" href="#">
+      <img src="https://thumbs.dreamstime.com/b/emblem-temp-247828679.jpg" alt="Logo" width="56" height="50" class="d-inline-block align-text-top">
+     JEROSH Boutique
+    </span>
+   
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#homesec">Home</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#offersec">Offers</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#featuresec">Features</a>
+        </li>
+          <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Sarees
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#one">Soft silk Sarees</a></li>
+            <li><a class="dropdown-item" href="#two">Cotton Sarees</a></li>
+             <li><a class="dropdown-item" href="#three">Linen Sarees</a></li>
+              <li><a class="dropdown-item" href="#four">Banarasi Sarees</a></li>
+          </ul>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#contactsec">Contact</a>
+        </li>
+       <li>
+        <a class="nav-item">
+           <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-bag" viewBox="0 0 16 16">
+  <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+</svg>
+        </a>
+       </li>
+      
+      </ul>
+    
+    </div>
+   
+
+   
+</nav>
+  
+    <section class="home" id="homesec">
+      <div class="container-fluid">
+  <div class="row align-items-center">
+    
+    <div class="col-sm-12 col-lg-6">
+      <h1>Why JEROSH?</h1>
+ <p class="lead" style="font-size: 30px;">
+  At JEROSH, we bridge the gap between loom and luxury. As both manufacturers and designers, we bring you the finest pure silk, breathable cotton, crisp linen, and colorful banarasi sarees straight from our production unit. By eliminating middlemen, we guarantee 100% authentic fabrics, impeccable craftsmanship, and timeless designs at unmatched value. Discover the luxury of pure, sustainable elegance.
+</p>
+    </div>
+    <div class="col-sm-12 col-lg-6">
+    
+      <img src="https://media.licdn.com/dms/image/v2/D4D12AQFm34N5wi5cxw/article-inline_image-shrink_1500_2232/B4DZUJjbEtHkAU-/0/1739622040146?e=2147483647&v=beta&t=jy4CVP_QnHvJkWUvdFo5vyaUVkr1qTKXVIqC9a26Z5U" class="rounded float-right" alt="not found" height="500px" width="650px">
+    </div>
+  </div>
+
+</div>
+
+    </section>
+    <section class="offers" id="offersec">
+      <div class="row align-items-center">
+      <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://www.shreenivassilks.com/cdn/shop/files/DSC_3177-1.jpg?v=1736578452" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block align-items-center">
+        <h5>Soft silks</h5>
+        <p>40% offer</p>
+         <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://www.kiransboutique.com/wp-content/uploads/2021/12/1676214062114_Black-linen-sarees-online-1024x768.jpeg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block align-items-center">
+        <h5>Linen Silks</h5>
+        <p>20% offer</p>
+         <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://thumbs.dreamstime.com/b/floral-print-cotton-saree-wooden-surface-most-bangladeshi-women-wear-sarees-to-weddings-festivals-bengali-girls-look-very-318861044.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block align-items-center">
+        <h5>Cotton Silks</h5>
+        <p>50% offer</p>
+         <a href="#" class="btn">Shop Now</a>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+    </section>
+    <section class="feature" id="featuresec">
+      <div class="container py-2">
+        <div class="row py-2">
+            <div class="col m-auto text-center">
+                <h1>Our Features</h1>
+                <p>We are proud to be a crop-to-clothing boutique that operates its own manufacturing unit, allowing us to deliver premium, authentic sarees without the retail markup. Our specialty lies in a dedicated mastery of natural textiles, expertly transforming soft silk, crisp linen, eye-catchy banarasi, and breathable cotton into wearable art. Because we supervise our own production lines, we guarantee a level of quality control and finish that mass-produced garments simply cannot match, offering you an exclusive, direct-from-the-weaver experience.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-12 col-lg-4">
+                <div class="card text-center" >
+
+  <div class="card-body">
+      <img src="https://cdn-icons-png.flaticon.com/512/9361/9361741.png" alt="Not found" width="100px" height="100px">
+    <h5 class="card-title">Direct from Manufacture</h5>
+    <p class="card-text">Authentic quality without the premium middleman markup.</p>
+    <a href="#" class="btn">Read more</a>
+  </div>
+</div>
+            </div>
+             <div class="col-sm-12 col-lg-4">
+                  <div class="card text-center" >
+
+  <div class="card-body">
+      <img src="https://cdn.vectorstock.com/i/500p/28/59/100-percent-pure-label-sticker-badge-stamp-icon-vector-50642859.jpg" alt="Not found" width="100px" height="100px">
+    <h5 class="card-title">100% Pure Fabrics</h5>
+    <p class="card-text">Handpicked, premium-grade Silk, Cotton, Linen and Jute Sarees.</p>
+    <a href="#" class="btn">Read more</a>
+  </div>
+</div>
+            </div>
+             <div class="col-sm-12 col-lg-4">
+                  <div class="card text-center" >
+
+  <div class="card-body">
+      <img src="https://static.vecteezy.com/system/resources/previews/046/475/073/non_2x/womans-heart-logo-or-modern-line-icon-line-art-and-icon-design-with-bold-outline-black-and-white-pixel-perfect-minimalistic-symbol-isolate-white-background-creative-logotype-vector.jpg" alt="Not found" width="100px" height="100px">
+    <h5 class="card-title">Exclusive Designs</h5>
+    <p class="card-text">Unique patterns curated in-house for the modern woman who loves tradition.</p>
+    <a href="#" class="btn">Read more</a>
+  </div>
+</div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <section class="sarees" id="sarees">
+      
+        <div class="row">
+            <div class="col">
+<h2 style="text-align: center; font-style: italic; font-size: 50px;">Our Wide Range Collection of Sarees that speak your language of elegance</h2>
+
+            </div>
+          </div>
+    <h2 style="color:  rgb(246, 229, 245); margin-left: 100px;">Soft Silk Sarees</h2>
+    </div>
+    <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/DeepIndigoBlueButtaWovenDesignSoftSilkFancySareewithContrastBorder6.webp?v=1767681504" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Deep Indigo Blue Butta Woven Design Soft Silk Saree</h6>
+  <p><del>Rs.7,550</del></p>
+  <p><b>Rs.4,550</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/PurpleAbstractWovenDesignSoftSilkSareewithContrastOrangeZariBorder6.webp?v=1765365440" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Purple Abstract Woven Design Soft Silk Saree</h6>
+  <p><del>Rs.13,950</del></p>
+  <p><b>Rs.8,310</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+          <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/RoyalVioletButtaZariWovenDesignPureKanchipuramSilkSareewithContrastZariBorder9.webp?v=1768547558&width=600" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Royal Violet Butta Zari Woven Pure Soft Skill Saree</h6>
+  <p><del>Rs.10,950</del></p>
+  <p><b>Rs.6,570</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/RaniRosePinkFloralButtaZariWovenDesignPureKanchipuramSilkSareewithZariBorder9.webp?v=1770719853" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Rani Rose Pink Floral Butta Zari Woven Pure Soft Silk Saree</h6>
+  <p><del>Rs.11,650</del></p>
+  <p><b>Rs.6,990</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+      <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/Red_Floral_Woven_Pure_Kanchipuram_Silk_Saree_01.webp?v=1758812274" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Red Floral Woven Pure Kanchipuram Silk Saree</h6>
+  <p><del>Rs.59,850</del></p>
+  <p><b>Rs.35,910</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/PurpleCheckedWovenPureKanchipuramSilkSareewithContrastBrownZariBorder6_7ef44a01-17a7-4625-a3e5-27190198c68e.webp?v=1763460696" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Purple Checked Woven Pure Kanchipuram Silk Saree</h6>
+  <p><del>Rs.24,250</del></p>
+  <p><b>Rs.14,550</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+         
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="one">
+     <img src="https://diademstore.com/cdn/shop/files/BlackFloralWovenDesignKanchipuramSilkSaree6.webp?v=1759900312&width=600" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Black Floral Woven Design Kanchipuram Silk Saree</h6>
+  <p><del>Rs.13,650</del></p>
+  <p><b>Rs.8,190</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+    </div>
+
+    <h2 style="color: rgb(246, 229, 245); margin-left: 100px;">Pure Cotton Sarees</h2>
+    </div>
+    <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://koina.in/cdn/shop/files/36_6545b28b-cd58-48e9-87f3-eb5fb20eed83.jpg?v=1776756223" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Bottle Green Pure Cotton Saree</h6>
+  <p><del>Rs.4,399</del></p>
+  <p><b>Rs.2,200</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://www.vikaboutique.com/cdn/shop/files/IMG_2133.jpg?v=1753181058&width=480" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Pure Jamdani Cotton Saree</h6>
+  <p><del>Rs.2,500</del></p>
+  <p><b>Rs.1,250</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+          <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://cdn.mysoresareeudyog.com/media/catalog/product/6/9/6938316_DRP_ZOM_1.jpg?auto=webp&format=pjpg&width=500&height=579&fit=cover&quality=95" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Pink Cotton Mysore Saree</h6>
+  <p><del>Rs.1,780</del></p>
+  <p><b>Rs.890</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://www.vikaboutique.com/cdn/shop/files/IMG_4920.jpg?v=1745395314&width=480" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Black Pure Jamdani Cotton Saree</h6>
+  <p><del>Rs.3,200</del></p>
+  <p><b>Rs.1,600</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+      <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://www.bbsaheb.com/wp-content/uploads/2026/02/Bagru-Cotton-Saree-1-28.webp" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Brown Natural Dyed Pure Cotton Saree</h6>
+  <p><del>Rs.1,300</del></p>
+  <p><b>Rs.650</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://sayalirajadhyakshasarees.com/cdn/shop/files/DSC3092_7ac0146b-bfca-4781-a08e-08639504bba7.jpg?v=1775381324" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Violet Cotton Paithani Saree</h6>
+  <p><del>Rs.16,800</del></p>
+  <p><b>Rs.8,400</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+         
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="two">
+     <img src="https://dhaagesarees.com/cdn/shop/files/E52A2D21-5322-44BD-8F42-FFFB61539AC4.png?v=1755580082&width=416" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Rainbow Pure Mulmul Cotton Saree</h6>
+  <p><del>Rs.2,800</del></p>
+  <p><b>Rs.1,400</b></p>
+  <a href="#" class="btn btn-warning">Add to Cart</a>
+</div>
+        </div>
+    </div>
+          
+    <h2 style="color: rgb(246, 229, 245); margin-left: 100px;">Pure Linen Sarees</h2>
+    <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://www.chinayabanaras.com/cdn/shop/files/Pink_color_Pure_Linen_Saree_with_Pichwai_Prints-CSR-1617B_2_-LOW-ChinayaBanaras_800x.jpg?v=1751379815" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Peach Color Pure Linen Saree</h6>
+  <p><del>Rs.1,300</del></p>
+  <p><b>Rs.1,040</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://www.chinayabanaras.com/cdn/shop/files/LIS-021_2_-LOW-ChinayaBanaras_800x.jpg?v=1775041320" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Mustard Yellow Printed Pure Linen Saree</h6>
+  <p><del>Rs.2,885</del></p>
+  <p><b>Rs.2,308</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+          <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://cdn.shopaccino.com/swadescreations/products/1-505315198842948_l.jpg?v=680" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Pink Pure Linen Woven Saree</h6>
+  <p><del>Rs.4,890</del></p>
+  <p><b>Rs.3,912</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://media.samyakk.in/pub/media/catalog/product/cache/d47d9b4b8c33f09ac326aed90267cb26/l/i/light-grey-woven-linen-silk-saree-gl00690.jpg" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Black Pure Linen Saree</h6>
+  <p><del>Rs.3,200</del></p>
+  <p><b>Rs.2,560</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+      <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://subarnam.com/cdn/shop/files/DSC03322.jpg?v=1776497720" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Blue Digital Printed Pure Linen Saree</h6>
+  <p><del>Rs.3,650</del></p>
+  <p><b>Rs.2,920</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://www.vikaboutique.com/cdn/shop/files/911801DA-1A24-45FA-8346-0F7ACD90B599.jpg?v=1743301559&width=480" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Blue Color Pure Linen Saree</h6>
+  <p><del>Rs.6,800</del></p>
+  <p><b>Rs.5,440</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+         
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="three">
+     <img src="https://assets0.mirraw.com/images/13367651/image_original_zoom.jpeg?1751455729" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Purple Leaf Digital Printed Linen Saree</h6>
+  <p><del>Rs.2,100</del></p>
+  <p><b>Rs.1,680</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+
+         
+          
+    <h2 style="color: rgb(246, 229, 245); margin-left: 100px;">Pure Banarasi Sarees</h2>
+    
+  
+    <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://khatrijamnadas.com/cdn/shop/files/C1771-1_1080x.jpg?v=1763117616" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Purple Jaal Banarasi Saree</h6>
+  <p><b>Rs.6,300</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+    <img src="https://theuseeshop.com/cdn/shop/files/RarePeacockTissueSilkHandworkBanarasiSaree_1.png?v=1775902231&width=832" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Rare Peacock Blue Banarasi Saree</h6>
+  <p><b>Rs.5,000</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+          <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://katanbanaras.com/cdn/shop/files/exquisite-satin-katan-banarasi-saree-9234606.jpg?v=1770807798" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Premium Satin Silk Banarasi Saree</h6>
+  <p><b>Rs.4,999</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://khatrijamnadas.com/cdn/shop/files/C1766-1_1080x.jpg?v=1763117608" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Magenta Jaal Banarasi Saree</h6>
+  <p><b>Rs.5,200</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+      <div class="row">
+        <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://www.houseofvardha.in/cdn/shop/files/Teal_Green_Satin_Silk_Banarasi_Saree_with_Zari_Woven_Booti_Heavy_Pallu-836-1_1024x1024.jpg?v=1779713429" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Teal Green Satin Banarasi Saree</h6>
+  <p><b>Rs.2,099</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://www.houseofvardha.in/cdn/shop/files/Dusty_Rose_Solid_Satin_Silk_Banarasi_Saree_with_Heavy_Zari_Border-841-1_1800x1800.jpg?v=1779715931" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Dusty Rose Solid Banarasi Saree</h6>
+  <p><b>Rs.7,400</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+         
+           <div class="col-lg-3 text-center">
+<div class="card">
+ 
+  <div class="card-body" id="four">
+     <img src="https://www.chinayabanaras.com/cdn/shop/files/BSS-013I_2_-_LOW_-Chinayabanaras.jpg?v=1753451950" class="card-img-top" alt="..." height="200px" width="200px">
+   
+  </div>
+  <h6>Bottle Green Banarasi Silk Saree</h6>
+  <p><b>Rs.16,658</b></p>
+  <a href="#" class="btn">Add to Cart</a>
+</div>
+        </div>
+    </div>
+    
+    </section>
+    <section class="contact" id="contactsec">
+       <div class="row row1">
+        <div class="col-lg-5 m-auto">
+          <h2 style="text-align: center;">Contact Us</h2>
+          <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label"></label>
+  <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="Name">
+</div> 
+     <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label"></label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Email">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label"></label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Comments"></textarea>
+</div>
+     </div>
+     </div>
+     <div class="text-center mt-3">
+     <button type="button" class="btn">Submit</button>
+      </div>
+     
+        
+
+    </section>
+    <footer>
+      <div class="row">
+        <div class="col-lg-3">
+          <h4>JEROSH Boutique</h4>
+          <p>Curating the finest handlooms, heritage silks, and contemporary weaves for the modern woman. Celebrating Indian craftsmanship, one drape at a time.<br/><br/>  Privacy Policy | Terms of Service | &copy; 2026 Designed by Roshni. All Rights Reserved.</p>
+
+        </div>
+        <div class="link col-lg-3">
+          <h4>Quick Links</h4>
+<ul class="nav flex-column">
+  <li class="nav-item">
+    <a class="nav-link" aria-current="page" href="#homesec">Home</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#offersec">Offers</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#featuresec">Features</a>
+  </li>
+   <li class="nav-item">
+    <a class="nav-link" href="#contactsec">Contact</a>
+  </li>
+</ul>
+        </div>
+        <div class="link col-lg-3">
+           <h4>Shop by Collection</h4>
+<ul class="nav flex-column">
+  <li class="nav-item">
+    <a class="nav-link" aria-current="page" href="#one">Softsilk Sarees</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#two">Cotton Sarees</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#three">Linen Sarees</a>
+  </li>
+   <li class="nav-item">
+    <a class="nav-link" href="#four">Banarasi Sarees</a>
+  </li>
+</ul>
+</div>
+        <div class="link col-lg-3">
+ <h4>Services</h4>
+<ul class="nav flex-column">
+  <li class="nav-item">
+    <a class="nav-link" aria-current="page" href="#">Track Your Orders</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Return & Replacement</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Exchange Policy</a>
+  </li>
+   <li class="nav-item">
+    <a class="nav-link" href="#">FAQ</a>
+  </li>
+</ul>
+
+        </div>
+      </div>
+    </footer>
+
+
+</body>
+</html>
+
+
+
